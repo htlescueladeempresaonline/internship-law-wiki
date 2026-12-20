@@ -7,7 +7,7 @@
 ## En breve
 
 - **¿Se puede firmar?** No hemos encontrado ninguna norma que prohíba a una empresa firmar un convenio de prácticas con un centro no oficial. Tampoco ninguna que regule ese convenio de forma expresa.
-- **¿El convenio protege por sí solo?** No. Si la práctica sustituye a un trabajador o no tiene formación real detrás, la relación es laboral, firme quien firme.
+- **¿El convenio protege por sí solo?** No: cuenta lo que pasa en la práctica, no el papel. Es formación si la persona cursa de verdad el curso, sus tareas salen de él, tiene un tutor en la empresa y no ocupa un puesto de plantilla. Si sustituye a un trabajador o no hay formación real detrás, la relación es laboral, aunque el convenio lo firme una universidad.
 - **¿Seguridad Social?** La formación no oficial queda fuera del régimen general de las prácticas (DA 52ª de la LGSS). Si la práctica es remunerada, la vía es el Real Decreto 1493/2011, con una duda de encaje que explicamos abajo.
 - **¿Estatuto del Becario?** No está en vigor. El proyecto caducó al disolverse el Congreso en octubre de 2026.
 
