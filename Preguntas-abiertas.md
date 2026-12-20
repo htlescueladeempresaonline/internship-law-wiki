@@ -36,3 +36,7 @@ Lo que las fuentes públicas no resuelven. Revisado el 20 de diciembre de 2026.
 | Chi assicura presso l'INAIL un curriculare promosso da una scuola straniera? | Le FAQ lombarde chiedono solo un accordo tra azienda e promotore | INAIL |
 | Le nuove Linee guida nazionali (comma 721) arriveranno? | Termine di 180 giorni scaduto nel 2022; la [Corte costituzionale](https://www.cortecostituzionale.it/actionSchedaPronuncia.do?param_ecli=ECLI:IT:COST:2023:70) ha annullato la lettera a) | Conferenza Stato-Regioni |
 | Indennità e durate nelle altre Regioni | Verificate solo Lombardia e Lazio | Regioni |
+
+---
+
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.

@@ -1,5 +1,10 @@
 # Registro de cambios · Log
 
+## [2026-12-20] update | todas las páginas
+- Cada página empieza por cómo hacer bien la práctica; lo que pasa si la práctica es en realidad un empleo se explica una vez, al final de las preguntas de la empresa. Los hechos, las fuentes y las cuestiones abiertas no cambian.
+- Quitados datos de inspecciones y avisos repetidos; en Home, la fila sobre el riesgo principal pasa a explicar qué hace que funcione.
+- La nota de información general, que no es asesoramiento jurídico, queda en el pie de cada página, también en las copias .md.
+
 ## [2026-12-20] create | Italia
 - Nueva página en italiano: curricular y extracurricular, promotores, indemnización (Lombardía, Lacio), comunicación obligatoria, INAIL, extracomunitarios.
 - Desmentido el supuesto mínimo nacional de 600 € atribuido al art. 26 del DL 48/2023.
@@ -19,3 +24,7 @@
 - Primeras dos páginas, con las normas leídas en su texto oficial.
 - España: excluida la formación no oficial de la DA 52ª (Criterio 3/2024); caducado el proyecto de Estatuto del Becario (RD 806/2026).
 - France : convention avec un établissement étranger admise en principe ; dérogation exigée pour les cursus à distance.
+
+---
+
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.

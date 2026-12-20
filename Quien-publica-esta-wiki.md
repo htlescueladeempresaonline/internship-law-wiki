@@ -20,3 +20,7 @@
 ## Límites
 
 Información general elaborada con ayuda de inteligencia artificial a partir de fuentes públicas y revisada contra ellas. No es asesoramiento jurídico y ningún abogado la ha validado.
+
+---
+
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.

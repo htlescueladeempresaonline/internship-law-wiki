@@ -2,14 +2,13 @@
 
 > **Vérifié le :** 20 décembre 2026 · **Champ :** Luxembourg · **Langue des sources :** français
 > **Qui publie :** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/fr/), organisme de formation espagnol non officiel qui signe des conventions de stage. C'est une partie intéressée : vérifiez les sources citées ([qui publie ce wiki](Quien-publica-esta-wiki)).
-> Information générale. Ne remplace pas l'avis d'un avocat en droit du travail.
 
 ## En bref
 
 - **Une école étrangère peut-elle signer ?** Oui. Le Code du travail vise expressément l'« établissement d'enseignement luxembourgeois ou étranger » et n'exige ni agrément ni accréditation.
-- **Cela suffit-il ?** Non. Pour le régime le plus simple, le stage doit être obligatoire et faire partie intégrante du programme de l'école. Sinon, c'est un stage pratique, mieux rémunéré et plus encadré.
+- **Quel régime ?** Le plus simple est le stage prévu par l'école : il est obligatoire et fait partie intégrante de son programme. Sinon, c'est un stage pratique, également possible, mieux rémunéré et plus encadré.
 - **Faut-il payer ?** Oui, dès quatre semaines : au moins 30 % du salaire social minimum pour un stage prévu par l'école, 40 % ou 75 % pour un stage pratique. Pour un stage prévu par l'école, le paiement n'est écarté qu'avec une attestation du ministère du Travail obtenue avant le début du stage.
-- **Convention espagnole ?** Elle doit contenir les mentions exigées par le droit luxembourgeois. La durée, le tuteur, le registre et l'assurance accident suivent les règles luxembourgeoises.
+- **Convention espagnole ?** Elle s'utilise avec les huit mentions du droit luxembourgeois, à ajouter par avenant si besoin. La durée, le tuteur, le registre et l'assurance accident suivent les règles luxembourgeoises.
 
 ## Questions de l'entreprise
 
@@ -20,8 +19,6 @@
 **Ce qui compte, c'est la place du stage dans la formation.** Selon l'Inspection du travail et des mines (ITM), « Sont uniquement visés les stages obligatoires qui sont organisés dans le cadre d'un cursus scolaire ». Guichet.lu cite comme exemple « les stages prescrits dans le cadre d'un Bachelor ou Master ».
 
 Si le stage n'est pas exigé par le programme de l'école, il relève du régime du stage pratique (voir plus bas). Le stagiaire doit alors être une personne « inscrite dans un établissement d'enseignement luxembourgeois ou étranger et qui suit de façon régulière un cycle d'enseignement » (art. L. 152-5).
-
-Nous n'avons trouvé aucune règle ni décision publiée sur le cas d'une formation privée, non officielle et entièrement en ligne.
 
 Sources : [Code du travail, version consolidée au 19-12-2026](https://data.legilux.public.lu/filestore/eli/etat/leg/code/travail/20261219/fr/pdf/eli-etat-leg-code-travail-20261219-fr-pdf.pdf) · [ITM, D2d1](https://itm.public.lu/fr/questions-reponses/droit-travail/autres-contrats/d/d2ds1/d1.html) · [Guichet.lu, convention de stage](https://guichet.public.lu/fr/entreprises/ressources-humaines/contrat-convention/jeunes-actifs/convention-stage.html)
 
@@ -65,7 +62,7 @@ Sources : [ITM, D2d5](https://itm.public.lu/fr/questions-reponses/droit-travail/
 - Sans attestation, le patron de stage doit payer au moins 30 % du salaire social minimum.
 - Pour un stage pratique, aucune exonération n'est prévue.
 
-En commission parlementaire, le ministre du Travail a dit que, lorsque des écoles étrangères exigent l'absence de rémunération, « le pays doit s'y conformer lorsque ces établissements scolaires étrangers l'exigent » (25 juin 2026). Nous n'avons trouvé aucune décision publiée sur une école privée, non officielle et en ligne.
+En commission parlementaire, le ministre du Travail a dit que, lorsque des écoles étrangères exigent l'absence de rémunération, « le pays doit s'y conformer lorsque ces établissements scolaires étrangers l'exigent » (25 juin 2026).
 
 Sources : [Code du travail](https://data.legilux.public.lu/filestore/eli/etat/leg/code/travail/20261219/fr/pdf/eli-etat-leg-code-travail-20261219-fr-pdf.pdf) · [Guichet.lu, convention de stage](https://guichet.public.lu/fr/entreprises/ressources-humaines/contrat-convention/jeunes-actifs/convention-stage.html) · [Commission du Travail, procès-verbal du 25-06-2026](https://wdocs-pub.chd.lu/docs/Reunions/2023_TRA/a0OMz00000FmwqfMAB/20260625_PV.pdf)
 
@@ -113,12 +110,9 @@ Demandez : la carte européenne d'assurance maladie, une attestation d'assurance
 
 Sources : [Guichet.lu, sécurité sociale du stagiaire](https://guichet.public.lu/fr/citoyens/sante/affiliation-securite-sociale/etudiant-stagaire/stagiaire.html) · [Guichet.lu, convention de stage](https://guichet.public.lu/fr/entreprises/ressources-humaines/contrat-convention/jeunes-actifs/convention-stage.html) · [Code du travail](https://data.legilux.public.lu/filestore/eli/etat/leg/code/travail/20261219/fr/pdf/eli-etat-leg-code-travail-20261219-fr-pdf.pdf) · [Code de la sécurité sociale, art. 85 et 91](https://data.legilux.public.lu/filestore/eli/etat/leg/code/securite_sociale/20260101/fr/pdf/eli-etat-leg-code-securite_sociale-20260101-fr-pdf.pdf)
 
-### Que risque l'entreprise ?
+### Et si le stage est détourné de son objet ?
 
-- **Requalification en contrat de travail.** Selon l'ITM, « s'il s'avérait que le stage a été détourné de son objet, le stagiaire pourrait demander la requalification du stage en contrat de travail ». Les indices sont l'absence de formation et un traitement comme salarié ordinaire. La requalification est plus facile si le stagiaire remplace un salarié absent ou licencié, ou si aucun tuteur n'a été désigné.
-- **Tâches interdites.** Le stage ne doit ni « suppléer des emplois permanents », ni « remplacer un salarié temporairement absent ni être utilisés pour faire face à des surcroits de travail temporaires » (art. L. 152-10).
-- **Contrôle de l'ITM.** Nous n'avons pas trouvé d'amende propre au chapitre des stages. Si l'employeur ne respecte pas une injonction de l'ITM, l'amende administrative va de 25 à 25 000 €, et jusqu'au double en cas de récidive dans les deux ans (art. L. 614-13).
-- **Litiges.** Les litiges relatifs aux conventions de stage, indemnité comprise, relèvent du tribunal du travail (art. L. 152-17).
+**Le stagiaire pourrait demander qu'il soit requalifié en contrat de travail.** Selon l'ITM, « s'il s'avérait que le stage a été détourné de son objet, le stagiaire pourrait demander la requalification du stage en contrat de travail ». Le stage ne doit ni « suppléer des emplois permanents », ni « remplacer un salarié temporairement absent ni être utilisés pour faire face à des surcroits de travail temporaires » (art. L. 152-10). Nous n'avons pas trouvé d'amende propre aux stages ; l'ITM contrôle, et si l'employeur ne suit pas une de ses injonctions, l'amende administrative va de 25 à 25 000 € (art. L. 614-13). Les litiges sur les conventions de stage relèvent du tribunal du travail (art. L. 152-17).
 
 Sources : [ITM, D2d19](https://itm.public.lu/fr/questions-reponses/droit-travail/autres-contrats/d/d2ds3/d19.html) · [Code du travail](https://data.legilux.public.lu/filestore/eli/etat/leg/code/travail/20261219/fr/pdf/eli-etat-leg-code-travail-20261219-fr-pdf.pdf)
 
@@ -126,7 +120,7 @@ Sources : [ITM, D2d19](https://itm.public.lu/fr/questions-reponses/droit-travail
 
 ### Puis-je faire un stage au Luxembourg avec une école qui n'est pas une université ?
 
-**La loi ne l'interdit pas, mais l'école doit exiger le stage dans son programme.** Sinon, vous relevez du stage pratique, et l'entreprise doit vous payer au moins 40 % du salaire social minimum dès quatre semaines. Demandez à l'entreprise quel régime elle applique avant de vous inscrire à une formation.
+**Oui.** Si votre programme exige le stage, c'est un stage prévu par l'école. Sinon, c'est un stage pratique, et l'entreprise vous paie au moins 40 % du salaire social minimum dès quatre semaines. L'entreprise vous dira quel régime elle applique.
 
 ### J'ai déjà mon diplôme : puis-je encore faire un stage ?
 
@@ -170,3 +164,7 @@ Le suivi de ces points est dans [Questions ouvertes](Preguntas-abiertas).
 
 - **Entreprise :** [la convention de stage de HTL](https://htlescueladeempresaonline.com/fr/convention-de-stage/) et [la page entreprises](https://htlescueladeempresaonline.com/fr/entreprises/).
 - **Étudiant :** [le stage avec convention, côté étudiant](https://htlescueladeempresaonline.com/fr/convention-de-stage/etudiants/) et [diplômés internationaux](https://htlescueladeempresaonline.com/fr/convention-de-stage/diplomes-internationaux/).
+
+---
+
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.

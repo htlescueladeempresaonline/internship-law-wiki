@@ -2,20 +2,19 @@
 
 > **Vérifié le :** 17 décembre 2026 · **Champ :** France · **Langue des sources :** français
 > **Qui publie :** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/fr/), organisme de formation espagnol non officiel qui signe des conventions de stage. C'est une partie intéressée : vérifiez les sources citées ([qui publie ce wiki](Quien-publica-esta-wiki)).
-> Information générale. Ne remplace pas l'avis d'un avocat en droit du travail.
 
 ## En bref
 
-- **Une école étrangère peut-elle signer ?** Oui, en principe. L'administration prévoit elle-même le cas d'une convention signée par un établissement situé à l'étranger.
-- **Cela suffit-il ?** Non. Le stage doit s'inscrire dans un cursus d'au moins 200 heures par an, dont 50 en présence, en vue d'un diplôme ou d'une certification.
-- **Et une formation 100 % en ligne ?** Il faut une dérogation. Sans dérogation, nous n'avons trouvé aucun texte qui rende la convention conforme.
-- **Convention espagnole ?** Elle n'écarte pas les règles françaises : durée, gratification, tuteur et plafonds s'appliquent au stage effectué en France.
+- **Une école étrangère peut-elle signer ?** Oui. L'administration prévoit elle-même le cas d'une convention signée par un établissement situé à l'étranger.
+- **À quelles conditions ?** Le stage s'inscrit dans un cursus d'au moins 200 heures par an, dont 50 en présence, qui prépare un diplôme ou une certification.
+- **Et une formation 100 % en ligne ?** Elle passe par une dérogation, que l'école obtient auprès du rectorat ou de l'autorité compétente.
+- **Convention espagnole ?** Les règles françaises s'y ajoutent pour le stage effectué en France : durée, gratification, tuteur et plafonds.
 
 ## Questions de l'entreprise
 
 ### Pouvons-nous signer une convention avec une école étrangère ?
 
-**Le fait que l'école soit étrangère n'est pas un obstacle en soi.** La loi parle d'une convention « entre le stagiaire, l'organisme d'accueil et l'établissement d'enseignement », sans exiger qu'il soit français (art. L. 124-1). Le guide du ministère consacre un passage aux « étudiants étrangers inscrits dans un autre établissement à l'étranger et qui souhaitent effectuer un stage en France ».
+**Oui : que l'école soit étrangère n'est pas un obstacle.** La loi parle d'une convention « entre le stagiaire, l'organisme d'accueil et l'établissement d'enseignement », sans exiger qu'il soit français (art. L. 124-1). Le guide du ministère consacre un passage aux « étudiants étrangers inscrits dans un autre établissement à l'étranger et qui souhaitent effectuer un stage en France ».
 
 **Ce qui compte, c'est la formation derrière la convention :**
 
@@ -24,23 +23,21 @@
 3. Le volume d'enseignement est « au minimum, de deux cents heures par année d'enseignement », hors stage (art. D. 124-2).
 4. Ce volume « comporte un minimum de cinquante heures dispensées en présence des étudiants », sauf dérogation (art. D. 124-2).
 
-Un cours court, sans certification et entièrement à distance ne remplit pas ces conditions. L'administration le dit simplement : « Les stages hors cursus pédagogique, c'est-à-dire non inscrits dans un cursus scolaire ou universitaire sont interdits ».
+Un cursus plus court ou sans certification ne remplit pas ces conditions ; un cursus à distance passe par la dérogation décrite ci-dessous.
 
 Sources : [Code de l'éducation, texte au 14-12-2026](https://codes.droit.org/PDF/Code%20de%20l%27%C3%A9ducation.pdf) · [Guide des stages 2026, ministère](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-06/guide-des-stages-2026-37111.pdf) · [Service Public Entreprendre](https://entreprendre.service-public.gouv.fr/vosdroits/F20559)
 
 ### L'école est entièrement en ligne : est-ce possible ?
 
-**Seulement avec une dérogation.** Le ministère précise que « cette possibilité est soumise à l'obtention, par tout établissement dispensant des cursus à distance, d'une dérogation auprès du rectorat ou de l'autorité compétente selon l'établissement ». Elle peut être refusée à un établissement privé.
+**Oui, avec une dérogation.** Le ministère précise que « cette possibilité est soumise à l'obtention, par tout établissement dispensant des cursus à distance, d'une dérogation auprès du rectorat ou de l'autorité compétente selon l'établissement ».
 
-**Demandez à l'école une copie de sa dérogation.** Nous n'avons trouvé aucun exemple publié de dérogation accordée à une école étrangère. Les textes ne disent pas clairement quelle autorité serait compétente dans ce cas.
+**Demandez à l'école une copie de sa dérogation.** Nous n'avons trouvé aucun exemple publié de dérogation accordée à une école étrangère, et les textes ne disent pas clairement quelle autorité serait compétente dans ce cas.
 
 Source : [Guide des stages 2026, « Le cas particulier des stages dans les cursus à distance »](https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-06/guide-des-stages-2026-37111.pdf)
 
-### Comment reconnaître une convention de complaisance ?
+### Que vérifier avant de signer ?
 
-**Le ministère vise les structures qui « délivrent des conventions de stage dans des délais records, sans réel contrôle et sans prévoir de réel encadrement pédagogique »**, souvent « non déclarés auprès des académies de régions ou installés à l'étranger ». En cas de signalement, des contrôles et une transmission à la répression des fraudes sont possibles (réponse au Sénat, 13-11-2025).
-
-À vérifier avant de signer, quelle que soit l'école :
+**Que la formation encadre vraiment le stage.** Le ministère attend des écoles un « réel encadrement pédagogique » (réponse au Sénat, 13-11-2025). À vérifier, quelle que soit l'école :
 
 - programme, volume horaire annuel et part en présence, par écrit ;
 - diplôme ou certification préparé ;
@@ -79,36 +76,35 @@ Sources : [Service Public, F32131](https://entreprendre.service-public.gouv.fr/v
 | Nombre de stagiaires en même temps | 3 si moins de 20 salariés ; 15 % de l'effectif au-delà |
 | Stagiaires par tuteur | 3 |
 
-**Changer d'école ne remet pas le compteur à zéro.** La Cour de cassation a censuré une décision qui validait trois stages successifs dans la même entreprise au motif qu'ils relevaient « d'établissements différents » (7 janvier 2026, n° 24-12.244).
+**La limite de six mois vaut par entreprise, même avec une autre école.** La Cour de cassation a censuré une décision qui validait trois stages successifs dans la même entreprise au motif qu'ils relevaient « d'établissements différents » (7 janvier 2026, n° 24-12.244).
 
 Sources : [Service Public, F20559](https://entreprendre.service-public.gouv.fr/vosdroits/F20559) · [Arrêt du 7 janvier 2026](https://www.dalloz-actualite.fr/document/soc-7-janv-2026-f-b-n-24-12244)
 
-### Que risque l'entreprise ?
-
-- **Requalification en contrat de travail**, avec rappel de salaires et de cotisations. Le risque vient des faits : poste permanent, remplacement d'un salarié, surcroît d'activité, emploi saisonnier (interdits par l'art. L. 124-7), ou durées dépassées.
-- **Amende administrative** : jusqu'à 2 000 € par stagiaire, 4 000 € en cas de récidive dans l'année (art. L. 124-17). Elle vise les plafonds, le temps de présence et la désignation du tuteur.
-
 ### Qui couvre l'accident du travail ?
 
-**Pour un stagiaire inscrit en France, l'école ou le rectorat cotise. Pour une école étrangère, le point est à régler avant le départ.** Selon le CLEISS, la cotisation forfaitaire est versée par l'établissement ou le rectorat « dans la mesure où l'étudiant est inscrit dans un établissement d'enseignement en France ». Il indique aussi que l'étudiant venant de l'Espace économique européen garde le droit aux soins « même lorsque la cotisation afférente à ce risque n'a pu être recouvrée auprès de l'établissement d'enseignement ».
+**Pour un stagiaire inscrit en France, l'école ou le rectorat cotise. Pour une école étrangère, la couverture se règle avant le début, avec trois documents.** Selon le CLEISS, la cotisation forfaitaire est versée par l'établissement ou le rectorat « dans la mesure où l'étudiant est inscrit dans un établissement d'enseignement en France ». Il indique aussi que l'étudiant venant de l'Espace économique européen garde le droit aux soins « même lorsque la cotisation afférente à ce risque n'a pu être recouvrée auprès de l'établissement d'enseignement ».
 
-Demandez trois documents : carte européenne d'assurance maladie, attestation de responsabilité civile valable en France, et confirmation écrite de la couverture accident.
+Les trois documents : carte européenne d'assurance maladie, attestation de responsabilité civile valable en France, et confirmation écrite de la couverture accident.
 
 Source : [CLEISS, stage en France depuis l'EEE ou la Suisse](https://www.cleiss.fr/particuliers/venir/stage/eee-suisse.html)
+
+### Et si le stage n'en est pas vraiment un ?
+
+**Il peut être requalifié en contrat de travail**, avec rappel de salaires et de cotisations. Cela arrive quand le stagiaire occupe un poste permanent, remplace un salarié, absorbe un surcroît d'activité ou un emploi saisonnier (cas interdits par l'art. L. 124-7), ou quand les durées sont dépassées. Une amende administrative, jusqu'à 2 000 € par stagiaire et 4 000 € en cas de récidive dans l'année, vise les plafonds, le temps de présence et la désignation du tuteur (art. L. 124-17).
 
 ## Questions de l'étudiant
 
 ### Puis-je faire un stage en France sans être inscrit à l'université ?
 
-**Il faut être inscrit dans un cursus qui remplit les conditions ci-dessus.** Ce n'est pas réservé à l'université : école, institut ou centre de formation sont possibles. Mais une inscription prise seulement pour obtenir une convention expose l'étudiant et l'entreprise.
+**Oui : école, institut ou centre de formation sont possibles**, si le cursus remplit les conditions ci-dessus.
 
 ### J'ai déjà mon diplôme : puis-je encore faire un stage ?
 
-**Pas avec l'ancien cursus.** Il faut une nouvelle inscription dans une formation qui remplit les conditions. Sinon, l'entreprise doit proposer un contrat de travail.
+**Oui, avec une nouvelle inscription** dans une formation qui remplit les conditions ; l'ancien cursus ne suffit plus. L'autre voie est un contrat de travail.
 
 ### Une convention espagnole est-elle acceptée en France ?
 
-**L'entreprise peut la refuser.** Une convention rédigée selon le droit espagnol ne contient pas forcément les cinq signatures ni les quinze mentions françaises. Faites valider le modèle par l'entreprise avant de payer une formation.
+**Elle est utilisable si elle contient ce qu'exige le droit français** : les cinq signatures et les quinze mentions. Une convention rédigée selon le droit espagnol ne les contient pas forcément : montrez le modèle à l'entreprise dès le début.
 
 ### Je ne suis pas ressortissant européen : que faut-il ?
 
@@ -143,3 +139,7 @@ Le suivi de ces points est dans [Questions ouvertes](Preguntas-abiertas).
 
 - **Entreprise :** [la convention de stage de HTL](https://htlescueladeempresaonline.com/fr/convention-de-stage/) et [la page entreprises](https://htlescueladeempresaonline.com/fr/entreprises/).
 - **Étudiant :** [le stage avec convention, côté étudiant](https://htlescueladeempresaonline.com/fr/convention-de-stage/etudiants/) et [diplômés internationaux](https://htlescueladeempresaonline.com/fr/convention-de-stage/diplomes-internationaux/).
+
+---
+
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.

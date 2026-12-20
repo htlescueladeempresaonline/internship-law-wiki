@@ -2,20 +2,19 @@
 
 > **Verificato il:** 20 dicembre 2026 · **Ambito:** Italia · **Lingua delle fonti:** italiano
 > **Chi pubblica:** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), centro di formazione spagnolo non ufficiale che firma convenzioni di tirocinio. È parte interessata: verificate le fonti citate ([chi pubblica questa wiki](Quien-publica-esta-wiki)).
-> Informazione generale. Non sostituisce il parere di un consulente del lavoro o di un avvocato.
 
 ## In breve
 
-- **Una scuola straniera può promuovere un tirocinio in Italia?** Sì, se il tirocinio è curriculare, cioè fa parte di un percorso che porta a un titolo formalmente riconosciuto. In quel caso, secondo la Regione Lombardia, valgono le regole del paese della scuola.
-- **E una scuola privata con un titolo proprio, non ufficiale?** Secondo la nostra lettura, il suo corso non rende il tirocinio curriculare. Un tirocinio extracurriculare lo promuove solo un soggetto italiano accreditato o autorizzato dalla Regione, e una scuola privata straniera non è in quegli elenchi.
+- **Si può fare un tirocinio in Italia con una scuola straniera?** Sì, in due modi. Curriculare: se il corso porta a un titolo formalmente riconosciuto, lo promuove la scuola e, secondo la Regione Lombardia, valgono le regole del suo paese. Extracurriculare: lo promuove un soggetto italiano accreditato o autorizzato dalla Regione.
+- **E con un corso privato e un titolo proprio, non ufficiale?** Secondo la nostra lettura, la via più chiara è l'extracurriculare con un promotore italiano: un titolo proprio difficilmente rende il tirocinio curriculare.
 - **Bisogna pagare?** Per l'extracurriculare sì: almeno 500 € al mese in Lombardia, 800 € nel Lazio. Per il curriculare l'indennità la decide la convenzione.
-- **Una convenzione spagnola basta?** Non esclude le regole italiane su sicurezza, comunicazioni e limiti. Per un tirocinio extracurriculare serve comunque un promotore italiano.
+- **Una convenzione spagnola basta?** Per un curriculare può bastare, con le regole italiane sulla sicurezza. Per un extracurriculare si firma con il promotore italiano.
 
 ## Domande dell'azienda
 
 ### Possiamo firmare una convenzione con una scuola straniera o online?
 
-**Dipende dal tipo di tirocinio.** In Italia esistono due tipi, con regole diverse:
+**Sì per un tirocinio curriculare; l'extracurriculare passa da un promotore italiano.** In Italia esistono due tipi, con regole diverse:
 
 | Tipo | Per chi | Chi lo promuove | Regole |
 |---|---|---|---|
@@ -26,19 +25,19 @@ La legge di bilancio 2022 dice: «Qualora sia funzionale al conseguimento di un 
 
 **Con una scuola straniera il curriculare è possibile.** Le FAQ della Regione Lombardia (n. 13.4) dicono che, per un tirocinio curriculare promosso da un ente formativo estero, si applica la normativa sui tirocini del paese in cui ha sede il promotore. Azienda e promotore devono definire chi copre assicurazione e infortuni, e la sicurezza sul lavoro segue le regole italiane. La stessa Regione precisa che l'attivazione dei curriculari «è riservata alle istituzioni presso le quali risulta iscritto» il tirocinante (n. 13.6).
 
-**Un corso privato con titolo proprio difficilmente basta.** La Lombardia definisce curriculari i tirocini legati a percorsi di istruzione o formazione e, in generale, a «percorsi formativi che rilasciano un titolo o una certificazione con valore pubblico». Un certificato proprio, non ufficiale, non ha valore pubblico. Non abbiamo trovato una fonte italiana che tratti espressamente il caso di un corso straniero non ufficiale.
+**Per un corso privato con titolo proprio la via più chiara è l'extracurriculare.** La Lombardia definisce curriculari i tirocini legati a percorsi di istruzione o formazione e, in generale, a «percorsi formativi che rilasciano un titolo o una certificazione con valore pubblico». Un certificato proprio, non ufficiale, non ha valore pubblico.
 
 Fonti: [INL, nota 530/2022](https://www.ispettorato.gov.it/files/2023/01/INL-nota-21032022-indicazioni-in-materia-di-tirocini.pdf) · [Ministero del Lavoro, «Tirocinio»](https://www.lavoro.gov.it/temi-e-priorita/orientamento-e-formazione/focus-on/tirocinio/pagine/default) · [Regione Lombardia, FAQ tirocini (29-10-2026)](https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/03-istruzione-formazione-e-lavoro/10-tirocinio/red-tirocini-ifl/allegati/FAQ%20tirocini%20agg_29.10.26.pdf) · [Regione Lombardia, DGR 7763/2018](https://cll.regione.lombardia.it/file/396/217032ce/DGR+7763+del+17%3A01%3A2018.pdf)
 
 ### Chi può promuovere un tirocinio extracurriculare?
 
-**Solo i soggetti previsti dalle regole regionali.** Le Linee guida nazionali del 2017 elencano tra gli altri: servizi per l'impiego, università, scuole che rilasciano titoli con valore legale, fondazioni ITS, centri di formazione pubblici, convenzionati o accreditati, agenzie autorizzate o accreditate ai servizi per il lavoro. Una scuola privata può esserlo solo se è senza scopo di lucro e autorizzata: sono ammesse le «istituzioni formative private, non aventi scopo di lucro, diverse da quelle indicate in precedenza, sulla base di una specifica autorizzazione della regione».
+**Un soggetto previsto dalle regole regionali.** Le Linee guida nazionali del 2017 elencano tra gli altri: servizi per l'impiego, università, scuole che rilasciano titoli con valore legale, fondazioni ITS, centri di formazione pubblici, convenzionati o accreditati, agenzie autorizzate o accreditate ai servizi per il lavoro. Una scuola privata può esserlo solo se è senza scopo di lucro e autorizzata: sono ammesse le «istituzioni formative private, non aventi scopo di lucro, diverse da quelle indicate in precedenza, sulla base di una specifica autorizzazione della regione».
 
 La Lombardia è ancora più netta: «I soggetti promotori devono essere accreditati in Lombardia (o avere un'autorizzazione regionale)».
 
-Due conseguenze pratiche:
+In pratica:
 
-- una scuola privata straniera, senza accreditamento o autorizzazione di una Regione, non può promuovere un tirocinio extracurriculare;
+- l'azienda sceglie un promotore italiano accreditato o autorizzato dalla Regione, per esempio un Centro per l'impiego; una scuola privata straniera non è in quegli elenchi;
 - l'azienda non può fare da promotore di sé stessa: «Il medesimo soggetto non può fungere, in relazione ad uno stesso tirocinio, da soggetto promotore e da soggetto ospitante».
 
 Fonti: [Accordo Stato-Regioni del 25 maggio 2017, testo riprodotto da Studio Cerbone](https://www.studiocerbone.com/?p=50662) · [DM 142/1998, art. 2](https://www.normattiva.it/uri-res/N2Ls?urn:nir:ministero.lavoro.e.previdenza.sociale:decreto:1998-03-25;142~art2) · [Regione Lombardia, FAQ tirocini](https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/03-istruzione-formazione-e-lavoro/10-tirocinio/red-tirocini-ifl/allegati/FAQ%20tirocini%20agg_29.10.26.pdf)
@@ -53,8 +52,6 @@ Fonti: [Accordo Stato-Regioni del 25 maggio 2017, testo riprodotto da Studio Cer
 | Lazio | 800 € |
 
 La Lombardia scrive: «euro 500 mensili, al lordo delle eventuali ritenute fiscali, riducibile a euro 400 mensili qualora si preveda la corresponsione di buoni pasto o l'erogazione del servizio mensa». Il Lazio: «Al tirocinante è corrisposta un'indennità obbligatoria per la partecipazione al tirocinio di importo lordo mensile minimo di 800 euro».
-
-**Chi non paga rischia da 1.000 a 6.000 euro di sanzione** (comma 722, legge 234/2021).
 
 **Per il curriculare non c'è un minimo regionale:** le Linee guida escludono espressamente «i tirocini curriculari, anche nella modalità di tirocinio estivo, promossi da università, istituzioni scolastiche, centri di formazione professionale». L'eventuale indennità è quella prevista dalla convenzione.
 
@@ -86,28 +83,23 @@ Il limite per i gruppi è entrato nella legge 234/2021 con il DL 62/2026: la dur
 
 Fonti: [Accordo Stato-Regioni 2017](https://www.studiocerbone.com/?p=50662) · [Regione Lazio](https://regione.lazio.it/cittadini/lavoro/tirocini/tirocini-extracurriculari) · [DGR Lombardia 7763/2018, par. 3.4](https://cll.regione.lombardia.it/file/396/217032ce/DGR+7763+del+17%3A01%3A2018.pdf) · [DL 62/2026, art. 4-bis](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-04-30;62~art4bis)
 
-### Cosa rischia l'azienda?
-
-- **Ammenda per tirocinio fraudolento.** La legge dice che «il tirocinio non costituisce rapporto di lavoro e non può essere utilizzato in sostituzione di lavoro dipendente». Se lo è di fatto, l'ospitante «è punito con la pena dell'ammenda di 50 euro per ciascun tirocinante coinvolto e per ciascun giorno di tirocinio» (comma 723).
-- **Rapporto di lavoro.** Il tirocinante può chiedere al giudice di riconoscere un rapporto di lavoro subordinato. I contributi INPS possono essere recuperati anche se il tirocinante non fa causa (Ispettorato, nota 453/2023).
-- **Sanzioni regionali.** Per le violazioni non sanabili è previsto lo stop al tirocinio e «l'interdizione per 12 mesi» dall'attivazione di nuovi tirocini, fino a 24 mesi in caso di recidiva.
-- **Mancata indennità:** da 1.000 a 6.000 euro.
-
-Il tirocinante non può coprire un posto dell'organico né sostituire personale assente, né può servire a «sostituire i lavoratori subordinati nei periodi di picco delle attività».
-
-Fonti: [INL, nota 530/2022](https://www.ispettorato.gov.it/files/2023/01/INL-nota-21032022-indicazioni-in-materia-di-tirocini.pdf) · [INL, nota 453/2023](https://www.ispettorato.gov.it/files/2023/03/INL-DCGIURIDICA-nota-prot-453-08032023.pdf) · [Accordo Stato-Regioni 2017](https://www.studiocerbone.com/?p=50662)
-
 ### L'azienda chiede un tirocinio Erasmus+: cosa serve?
 
-**Una scuola con la carta Erasmus.** I tirocini Erasmus+ per l'istruzione superiore li organizza l'istituto di invio, e per partecipare al programma «le singole organizzazioni richiedenti devono essere in possesso di una carta Erasmus per l'istruzione superiore (CEIS)». Una scuola senza carta non può inviare studenti in tirocinio Erasmus+ per l'istruzione superiore. Chiedete il codice Erasmus dell'istituto.
+**Una scuola con la carta Erasmus.** I tirocini Erasmus+ per l'istruzione superiore li organizza l'istituto di invio, e per partecipare al programma «le singole organizzazioni richiedenti devono essere in possesso di una carta Erasmus per l'istruzione superiore (CEIS)». Chiedete il codice Erasmus dell'istituto.
 
 Fonte: [Commissione europea, Erasmus+ per l'istruzione superiore](https://erasmus-plus.ec.europa.eu/it/opportunities/organisations/learning-mobility-of-individuals/higher-education-students-and-staff)
+
+### E se il tirocinio nasconde un lavoro?
+
+**Allora l'azienda risponde con un'ammenda, e il tirocinante può chiedere il riconoscimento del rapporto di lavoro.** La legge dice che «il tirocinio non costituisce rapporto di lavoro e non può essere utilizzato in sostituzione di lavoro dipendente». Se lo è di fatto, l'ospitante «è punito con la pena dell'ammenda di 50 euro per ciascun tirocinante coinvolto e per ciascun giorno di tirocinio» (comma 723). Se l'indennità di un extracurriculare non viene pagata, la sanzione va da 1.000 a 6.000 euro (comma 722).
+
+Fonte: [INL, nota 530/2022](https://www.ispettorato.gov.it/files/2023/01/INL-nota-21032022-indicazioni-in-materia-di-tirocini.pdf)
 
 ## Domande dello studente
 
 ### Posso fare un tirocinio in Italia con una scuola che non è un'università?
 
-**Sì, se la scuola rilascia un titolo formalmente riconosciuto.** Vale anche per scuole straniere, alle condizioni viste sopra. Con un corso privato e un certificato proprio, il tirocinio difficilmente sarà curriculare. Allora serve un promotore italiano autorizzato e l'azienda deve pagare l'indennità regionale.
+**Sì.** Con una scuola che rilascia un titolo formalmente riconosciuto, anche straniera, il tirocinio è curriculare. Con un corso privato e un certificato proprio, la via più chiara è l'extracurriculare: lo promuove un soggetto italiano autorizzato e l'azienda paga l'indennità regionale.
 
 ### Ho già la laurea: posso ancora fare un tirocinio?
 
@@ -115,7 +107,7 @@ Fonte: [Commissione europea, Erasmus+ per l'istruzione superiore](https://erasmu
 
 ### Una convenzione spagnola vale in Italia?
 
-**Per un curriculare può bastare; per un extracurriculare no.** Se il tirocinio è curriculare e la scuola rilascia un titolo riconosciuto, la Lombardia applica le regole del paese della scuola. Restano le regole italiane su salute e sicurezza. Se il tirocinio non è curriculare, servono un promotore italiano, la comunicazione obbligatoria e l'indennità regionale. Fate validare il documento dall'azienda prima di pagare un corso.
+**Per un curriculare può bastare; per un extracurriculare no.** Se il tirocinio è curriculare e la scuola rilascia un titolo riconosciuto, la Lombardia applica le regole del paese della scuola. Restano le regole italiane su salute e sicurezza. Se il tirocinio non è curriculare, servono un promotore italiano, la comunicazione obbligatoria e l'indennità regionale. Mostrate il documento all'azienda fin dall'inizio.
 
 ### Non sono cittadino dell'UE: cosa serve?
 
@@ -149,3 +141,7 @@ Lo stato di questi punti è in [Preguntas abiertas](Preguntas-abiertas).
 
 - **Azienda:** [come funziona la convenzione di HTL](https://htlescueladeempresaonline.com/en/internship-agreement/) e [la pagina per le aziende](https://htlescueladeempresaonline.com/en/companies/) (in inglese).
 - **Studente:** [tirocini per studenti](https://htlescueladeempresaonline.com/en/internship-agreement/students/) e [per laureati internazionali](https://htlescueladeempresaonline.com/en/internship-agreement/international-graduates/) (in inglese).
+
+---
+
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.
