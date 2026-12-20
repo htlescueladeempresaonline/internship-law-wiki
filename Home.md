@@ -12,7 +12,7 @@ What the law says when a company takes an intern whose school is **not a univers
 | Spain | [Prácticas en España](Practicas-en-Espana) | Spanish | 2026-12-17 |
 | France | [Stages en France](Stages-en-France) | French | 2026-12-17 |
 | Luxembourg | [Stages au Luxembourg](Stages-au-Luxembourg) | French | 2026-12-20 |
-| Italy | [Tirocini in Italia](Tirocini-in-Italia) | Italian | 2026-12-20 | [Stages au Luxembourg](Stages-au-Luxembourg) | French | 2026-12-20 | [Tirocini in Italia](Tirocini-in-Italia) | Italian | 2026-12-20 |
+| Italy | [Tirocini in Italia](Tirocini-in-Italia) | Italian | 2026-12-20 |
 
 ## Short answers
 
