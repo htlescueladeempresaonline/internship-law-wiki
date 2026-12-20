@@ -9,4 +9,6 @@
 - [Preguntas abiertas · Questions ouvertes · Open questions](https://htlescueladeempresaonline.github.io/internship-law-wiki/Preguntas-abiertas.md)
 - [Quién publica esta wiki](https://htlescueladeempresaonline.github.io/internship-law-wiki/Quien-publica-esta-wiki.md)
 - [Registro de cambios · Log](https://htlescueladeempresaonline.github.io/internship-law-wiki/Registro-de-cambios.md)
+- [Stages au Luxembourg avec une école étrangère ou en ligne : ce que dit la loi](https://htlescueladeempresaonline.github.io/internship-law-wiki/Stages-au-Luxembourg.md)
 - [Stages en France avec une école étrangère ou en ligne : ce que dit la loi](https://htlescueladeempresaonline.github.io/internship-law-wiki/Stages-en-France.md)
+- [Tirocini in Italia con una scuola straniera, privata o online: cosa dice la legge](https://htlescueladeempresaonline.github.io/internship-law-wiki/Tirocini-in-Italia.md)

@@ -137,7 +137,7 @@ Fuente: [RD 625/1985](https://www.boe.es/eli/es/rd/1985/04/02/625/con)
 
 ### ¿Y si la empresa está fuera de España?
 
-**Se aplican las normas del país donde haces las prácticas**, aunque el convenio se firme según la ley española. Para Francia, vea [Stages en France](Stages-en-France).
+**Se aplican las normas del país donde haces las prácticas**, aunque el convenio se firme según la ley española. Vea [Stages en France](Stages-en-France), [Stages au Luxembourg](Stages-au-Luxembourg) y [Tirocini in Italia](Tirocini-in-Italia).
 
 ## Lo que no está claro
 
