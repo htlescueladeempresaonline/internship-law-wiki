@@ -1,5 +1,8 @@
 # Registro de cambios · Log
 
+## [2026-12-20] update | España
+- Quitada una valoración propia sobre qué normas citar en un convenio; el criterio de la Seguridad Social y su enlace siguen.
+
 ## [2026-12-18] update | todas las páginas
 - Al final de cada página, «Siguiente paso» con enlaces a htlescueladeempresaonline.com; el nombre del editor enlaza a su web.
 

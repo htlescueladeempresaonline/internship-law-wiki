@@ -32,7 +32,7 @@ Fuentes: [RD 592/2014](https://www.boe.es/buscar/act.php?id=BOE-A-2014-8138) · 
 
 **El Real Decreto 1845/1994 está derogado** desde el 31 de julio de 2014, por el Real Decreto 592/2014. Un convenio que todavía lo cite necesita revisión.
 
-El Real Decreto-ley 2/2023 creó la cotización de las prácticas (DA 52ª), pero la formación no oficial está excluida de ella. Citarlo como base de un convenio de este tipo puede confundir.
+El Real Decreto-ley 2/2023 creó la cotización de las prácticas (DA 52ª), pero la formación no oficial está excluida de ella.
 
 Fuentes: [RD 1845/1994, estado](https://www.boe.es/eli/es/rd/1994/09/09/1845) · [Criterio 3/2024 de la Seguridad Social](https://www.seg-social.es/descarga/es/CRITERIO32024)
 
