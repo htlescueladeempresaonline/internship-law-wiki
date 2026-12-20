@@ -1,0 +1,12 @@
+# Internship law by country
+
+> What the law says when a company takes an intern whose school is not a university: a private, online or foreign training centre. Each country page is…
+
+## Pages (Markdown)
+
+- [Internship law by country](https://htlescueladeempresaonline.github.io/internship-law-wiki/Home.md)
+- [Prácticas en España con un centro de formación no oficial: qué dice la ley](https://htlescueladeempresaonline.github.io/internship-law-wiki/Practicas-en-Espana.md)
+- [Preguntas abiertas · Questions ouvertes · Open questions](https://htlescueladeempresaonline.github.io/internship-law-wiki/Preguntas-abiertas.md)
+- [Quién publica esta wiki](https://htlescueladeempresaonline.github.io/internship-law-wiki/Quien-publica-esta-wiki.md)
+- [Registro de cambios · Log](https://htlescueladeempresaonline.github.io/internship-law-wiki/Registro-de-cambios.md)
+- [Stages en France avec une école étrangère ou en ligne : ce que dit la loi](https://htlescueladeempresaonline.github.io/internship-law-wiki/Stages-en-France.md)
