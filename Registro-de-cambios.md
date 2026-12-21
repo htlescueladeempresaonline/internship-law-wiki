@@ -1,7 +1,7 @@
 # Registro de cambios · Log
 
 ## [2026-12-21] update | todas las páginas
-- Cabeceras, pie y página del editor: se mantiene quién publica la wiki, sin la mención de parte interesada.
+- Cabeceras, pie y página del editor más breves.
 
 ## [2026-12-20] update | todas las páginas
 - Cada página empieza por cómo hacer bien la práctica; lo que pasa si la práctica es en realidad un empleo se explica una vez, al final de las preguntas de la empresa. Los hechos, las fuentes y las cuestiones abiertas no cambian.
