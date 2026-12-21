@@ -1,7 +1,7 @@
 # Prácticas en España con un centro de formación no oficial: qué dice la ley
 
 > **Verificado:** 17 de diciembre de 2026 · **Ámbito:** España · **Idioma de las fuentes:** español
-> **Quién lo publica:** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/), un centro de formación no oficial que firma convenios de prácticas. Es parte interesada: compruebe las fuentes enlazadas ([quién publica esta wiki](Quien-publica-esta-wiki)).
+> **Quién lo publica:** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/), un centro de formación no oficial que firma convenios de prácticas. ([quién publica esta wiki](Quien-publica-esta-wiki)).
 
 ## En breve
 
@@ -147,4 +147,4 @@ El estado de cada punto se sigue en [Preguntas abiertas](Preguntas-abiertas).
 
 ---
 
-Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/). General information, not legal advice.

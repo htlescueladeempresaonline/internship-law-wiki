@@ -1,7 +1,7 @@
 # Stages en France avec une école étrangère ou en ligne : ce que dit la loi
 
 > **Vérifié le :** 17 décembre 2026 · **Champ :** France · **Langue des sources :** français
-> **Qui publie :** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/fr/), organisme de formation espagnol non officiel qui signe des conventions de stage. C'est une partie intéressée : vérifiez les sources citées ([qui publie ce wiki](Quien-publica-esta-wiki)).
+> **Qui publie :** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/fr/), organisme de formation espagnol non officiel qui signe des conventions de stage. ([qui publie ce wiki](Quien-publica-esta-wiki)).
 
 ## En bref
 
@@ -142,4 +142,4 @@ Le suivi de ces points est dans [Questions ouvertes](Preguntas-abiertas).
 
 ---
 
-Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/). General information, not legal advice.

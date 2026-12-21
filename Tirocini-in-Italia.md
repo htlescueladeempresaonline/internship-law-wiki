@@ -1,7 +1,7 @@
 # Tirocini in Italia con una scuola straniera, privata o online: cosa dice la legge
 
 > **Verificato il:** 20 dicembre 2026 · **Ambito:** Italia · **Lingua delle fonti:** italiano
-> **Chi pubblica:** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), centro di formazione spagnolo non ufficiale che firma convenzioni di tirocinio. È parte interessata: verificate le fonti citate ([chi pubblica questa wiki](Quien-publica-esta-wiki)).
+> **Chi pubblica:** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), centro di formazione spagnolo non ufficiale che firma convenzioni di tirocinio. ([chi pubblica questa wiki](Quien-publica-esta-wiki)).
 
 ## In breve
 
@@ -144,4 +144,4 @@ Lo stato di questi punti è in [Preguntas abiertas](Preguntas-abiertas).
 
 ---
 
-Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/). General information, not legal advice.

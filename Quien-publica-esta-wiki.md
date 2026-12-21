@@ -2,7 +2,7 @@
 
 **[HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/)**, nombre comercial registrado en España. Es un centro de formación no reglada: da cursos online con título propio, no oficial, y firma convenios de prácticas entre sus estudiantes y las empresas.
 
-**Tenemos interés en el tema.** Por eso cada respuesta enlaza al texto oficial y decimos también lo que nos perjudica o no está resuelto.
+Cada respuesta enlaza al texto oficial. Lo que no está resuelto se dice y se sigue en [Preguntas abiertas](Preguntas-abiertas).
 
 ## Cómo trabaja HTL
 
@@ -13,9 +13,9 @@
 
 ## Qui publie · Who publishes
 
-**FR —** Ce wiki est publié par HTL Escuela de Empresa Online, organisme de formation espagnol non officiel qui signe des conventions de stage selon le droit espagnol. C'est une partie intéressée.
+**FR —** Ce wiki est publié par HTL Escuela de Empresa Online, organisme de formation espagnol non officiel qui signe des conventions de stage selon le droit espagnol.
 
-**EN —** This wiki is published by HTL Escuela de Empresa Online, a Spanish non-official training centre that signs internship agreements under Spanish law. It has an interest in the subject.
+**EN —** This wiki is published by HTL Escuela de Empresa Online, a Spanish non-official training centre that signs internship agreements under Spanish law.
 
 ## Límites
 
@@ -23,4 +23,4 @@ Información general elaborada con ayuda de inteligencia artificial a partir de 
 
 ---
 
-Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/). General information, not legal advice.

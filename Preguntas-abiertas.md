@@ -39,4 +39,4 @@ Lo que las fuentes públicas no resuelven. Revisado el 20 de diciembre de 2026.
 
 ---
 
-Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/). General information, not legal advice.

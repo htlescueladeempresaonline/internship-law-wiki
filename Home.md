@@ -2,7 +2,7 @@
 
 What the law says when a company takes an intern whose school is **not a university**: a private, online or foreign training centre. Each country page is written in the language of its legal sources and answers the questions companies and students actually ask.
 
-> **Published by** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), a Spanish training centre that signs internship agreements. We have an interest in the subject, so every answer links to the official text. [Who publishes this](Quien-publica-esta-wiki)
+> **Published by** [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), a Spanish training centre that signs internship agreements. Every answer links to the official text. [Who publishes this](Quien-publica-esta-wiki)
 > **Last check:** 20 December 2026.
 
 ## Countries
@@ -40,4 +40,4 @@ The table is a summary. Each country page gives the conditions, the sources and,
 
 ---
 
-Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/), an interested party. General information, not legal advice.
+Published by [HTL Escuela de Empresa Online](https://htlescueladeempresaonline.com/en/). General information, not legal advice.
